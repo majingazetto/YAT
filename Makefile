@@ -15,7 +15,6 @@ ASM				= sjasmplus
 SYMFILE			= $(basename $(SOURCE)).sym
 LSTFILE			= $(basename $(SOURCE)).lst
 SRC_DIR			= SRC
-RES_DIR			= RES
 
 # 	=========================================================================
 # 	VARS
@@ -33,7 +32,6 @@ ALL_SOURCES_GEN	= $(shell find  $(SRC_DIR) -type f -name "*.Z8A" ! -wholename "*
 
 INCLUDES 		= -I.	\
 				  -I$(SRC_DIR) \
-				  -I$(RES_DIR) \
 
 
 DEFINES			= -DON=$(ON)\
